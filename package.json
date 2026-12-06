@@ -1,0 +1,10 @@
+{
+  "name": "appsec-header-auditor",
+  "version": "1.0.0",
+  "description": "Automated HTTP security header, cookie, and CORS posture auditor for CI/CD pipelines",
+  "type": "module",
+  "main": "auditor.js",
+  "scripts": {
+    "audit": "node auditor.js"
+  }
+}
